@@ -14,6 +14,8 @@ Masks are done by drawing in the window. At the top there are three buttons to p
 ## Effects
 Located in the lower left. Pick an [effect](https://github.com/iliketigerz/GifCensor/wiki/Effects) using the radio buttons. Effects that have their own settings will have some extra fields or controls next to it.
 
+The opacity control allows effects to be overlaid on the original file.
+
 ## Processing and queue buttons
 In the bottom right, click "process" to apply the effect. The progress is displayed in the box above it. There are some arrows to let you navigate the "image history", when an image is processed it gets added to the history. You can clear it with the button at the bottom to release control of those files. The middle arrows step forward and back 1 image, the outer ones will jump to the start or end of the history.
 
