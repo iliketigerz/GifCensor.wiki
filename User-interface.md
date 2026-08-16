@@ -6,6 +6,10 @@ This tab is where you will spend the bulk of your time. You can see your file an
 Once an image is loaded, you can pan around with the middle mouse button and zoom in and out on the image.
 Mask drawing controls are located at the top of the window.
 
+## Drawing
+
+Masks are done by drawing in the window. At the top there are three buttons to pick between "Paint Mode", "Rectangle Mode" and "Flood fill mode". In paint mode, left click to draw, right click to erase. You can change the brush size with the slider.  In the rectangle mode just click and drag to draw a rectangle. The flood fill mode works the same as in most other programs, with a slider to adjust the sensitivity. It only uses the first frame in videos and gifs, so YMMV, but can help sometimes.
+
 ## Effects
 Located in the lower left. Pick an [effect](https://github.com/iliketigerz/GifCensor/wiki/Effects) using the radio buttons. Effects that have their own settings will have some extra fields or controls next to it.
 
