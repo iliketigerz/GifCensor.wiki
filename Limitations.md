@@ -1,0 +1,4 @@
+When gifs are processed each of the frames are held in memory. Large or very long gifs can eat a lot of RAM when processed.
+
+When you process a video, a folder called "(filename)_frames" will be created to store all of the frames on disc. Processed frames (with effect applied) appear in a new folder called "(filename)_processed". If "reuse processed frames" is enabled, when you apply the next effect the frames from the corresponding _processed folder will be reused. 
+You can delete these folders with the "purge temp files" button. This can however cause issues if you then go back in the history and apply an edit from scratch, it will just use the newest _processed_frames folder. This is to be fixed later, for now just purging the folders works.
