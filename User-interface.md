@@ -5,6 +5,7 @@ The top of the UI is divided into two tabs, Main and Animation Utilities. Below 
 This tab is where you will spend the bulk of your time. You can see your file and create your [masks](https://github.com/iliketigerz/GifCensor/wiki/Masks).
 Once an image is loaded, you can pan around with the middle mouse button and zoom in and out on the image.
 Mask drawing controls are located at the top of the window.
+Note that files cannot be dragged directly into this editing area. This is a software limitation. You can drag them anywhere else!
 
 ## Drawing
 
