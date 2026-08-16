@@ -1,4 +1,3 @@
-## Effects 
 Effects are the main way of modifying your files. Different effects can be chosen by clicking the radio button next to each option. Effects are applied to the masked area, if no mask is set then the image will be unmodified. In these examples, a rectangle was drawn over the butterfly.
 
 ### Example image (No effects)
