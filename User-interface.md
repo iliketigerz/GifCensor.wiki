@@ -1,8 +1,7 @@
-![Main UI page](https://github.com/iliketigerz/GifCensor/blob/main/docs/gc_main.png)
-
 The top of the UI is divided into two tabs, Main and Animation Utilities. Below that are the options for the effects, some extra mask controls, and the buttons to process and move between files.
 
-## Main
+# Main
+![Main UI page](https://github.com/iliketigerz/GifCensor/blob/main/docs/gc_main.png)
 This tab is where you will spend the bulk of your time. You can see your file and create your [masks](https://github.com/iliketigerz/GifCensor/wiki/Masks).
 Once an image is loaded, you can pan around with the middle mouse button and zoom in and out on the image.
 Mask drawing controls are located at the top of the window.
@@ -27,3 +26,11 @@ This saves you a lot of work if you want to "track" something in a video or gif,
 
 ![gif of the chroma keyer in use](https://github.com/iliketigerz/GifCensor/blob/main/docs/BBB_apple_chroma_pixel.gif)
 
+# Animation Utilities
+![Main UI page](https://github.com/iliketigerz/GifCensor/blob/main/docs/gc_util.png)
+Some basic things to aid with video / gif processing. 
+Most of it is taken up with a side by side view of the start and end frame, as set by the frame ranges option. These frames get extracted when an animation is loaded. If you change the frame range, click "Show frames at range" to update the display.
+
+"Reuse processed frames" - Enabled by default. When you process a video, you end up with a folder called (filename)_frames, then (filename)_frames_processed. When this setting is on, any subsequent edits you make will get applied to the frames in the _frames_processed folder, instead of extracting the frames from any modified file. If you turn this off, the program will try to use the original _frames folder, if it exists. Note that this behaviour doesn't cause issues if you start working on a new file with a different filename, you won't end up with the other one's frames. The implementation for this still has some flaws to work out, the program will always search for the newest _frames_processed folder so if you want to use an older exported video, make sure to clear the history and then reimport the file.
+
+"Purge frame folders" will delete any _frames or _frames_processed folders in the same folder as the currently open file, irrespective of filename! Take care not to delete something you care about. You can always manually delete folders later in file explorer, etc.
