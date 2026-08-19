@@ -1,11 +1,11 @@
-The top of the UI is divided into two tabs, Main and Animation Utilities. Below that are the options for the effects, some extra mask controls, and the buttons to process and move between files.
+The top of the UI is divided into two tabs, Main and Animation Utilities. Below that are the options for the effects, some extra mask controls, and the buttons to process and move between files. Images, gifs and videos are loaded by dragging them into the application.
 
 # Main
 ![Main UI page](https://github.com/iliketigerz/GifCensor/blob/main/docs/gc_main.png)
 This tab is where you will spend the bulk of your time. You can see your file and create your [masks](https://github.com/iliketigerz/GifCensor/wiki/Masks).
 Once an image is loaded, you can pan around with the middle mouse button and zoom in and out on the image.
 Mask drawing controls are located at the top of the window.
-Note that files cannot be dragged directly into this editing area. This is a software limitation. You can drag them anywhere else!
+
 
 ## Drawing
 
